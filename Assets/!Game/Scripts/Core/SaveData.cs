@@ -1,7 +1,5 @@
-using NUnit.Framework;
 using System;
 using System.Collections.Generic;
-using UnityEngine;
 
 [Serializable]
 public class SaveData
@@ -10,7 +8,7 @@ public class SaveData
     public int HighScore;
     public bool IsTutorialCompleted;
     public string SelectedCatId = "cat_default";
-    public string SelectedNackgroundId = "bg_default";
+    public string SelectedBackgroundId = "bg_default";
     public List<string> UnlockedCatIds = new() { "cat_default" };
     public List<string> UnlockedBackgroundIds = new() { "bg_default" };
 }

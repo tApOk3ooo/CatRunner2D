@@ -1,5 +1,3 @@
-using System;
-using System.Xml.Serialization;
 using UnityEngine;
 
 public class SaveService
@@ -23,6 +21,19 @@ public class SaveService
         else
         {
             Data = new SaveData();
+        }
+
+        Data.UnlockedCatIds ??= new();
+        Data.UnlockedBackgroundIds ??= new();
+
+        if (!Data.UnlockedCatIds.Contains("cat_default"))
+        {
+            Data.UnlockedCatIds.Add("cat_default");
+        }
+
+        if (!Data.UnlockedBackgroundIds.Contains("bg_default"))
+        {
+            Data.UnlockedBackgroundIds.Add("bg_default");
         }
     }
 
