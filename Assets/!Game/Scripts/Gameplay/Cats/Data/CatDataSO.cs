@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "CatData_New", menuName = "CatRunner2D/Cat Data")]
+[CreateAssetMenu(fileName = "CatData", menuName = "Data/Cat")]
 public class CatDataSO : ScriptableObject
 {
     [field: SerializeField] public string Id { get; private set; } = "cat_default";
