@@ -8,11 +8,11 @@ public sealed class StickyToolItem : MonoBehaviour, IPointerDownHandler, IDragHa
 {
     [SerializeField] private ToolDataSO _data;
 
-    [Header("Ощущение захвата")]
+    [Header("Grab Feel")]
     [SerializeField] private float _grabbedScale = 1.15f;
     [SerializeField] private float _minRubWorldDistance = 0.01f;
 
-    [Header("Пружинный возврат")]
+    [Header("Spring Return")]
     [SerializeField] private float _springStiffness = 280f;
     [SerializeField] private float _springDamping = 18f;
     [SerializeField] private float _stopThreshold = 0.5f;

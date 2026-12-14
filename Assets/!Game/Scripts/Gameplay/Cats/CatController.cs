@@ -14,7 +14,7 @@ public sealed class CatController : MonoBehaviour
         LeavingAngry
     }
 
-    [Header("Параметры движения")]
+    [Header("Movement")]
     [SerializeField] private float _enterDuration = 0.35f;
     [SerializeField] private float _leaveDuration = 0.3f;
     [SerializeField] private float _verticalOffset = 8f;

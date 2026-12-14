@@ -7,7 +7,7 @@ public class CatDataSO : ScriptableObject
     [field: SerializeField] public string DisplayName { get; private set; } = "Базовый котик";
     [field: SerializeField] public int BaseRewardCoins { get; private set; } = 10;
 
-    [Header("Визуал состояний")]
+    [Header("State Visuals")]
     [field: SerializeField] public Sprite NeutralSprite { get; private set; }
     [field: SerializeField] public Sprite HappySprite { get; private set; }
     [field: SerializeField] public Sprite AngrySprite { get; private set; }
