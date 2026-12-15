@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7ec4d80cd41bd746a06cc3f499cdf92, type: 3}
+  m_Name: CatData_Ginger
+  m_EditorClassIdentifier: Assembly-CSharp::CatDataSO
+  <Id>k__BackingField: cat_ginger
+  <DisplayName>k__BackingField: "\u0420\u044B\u0436\u0438\u0439 \u043A\u043E\u0442\u0438\u043A"
+  <BaseRewardCoins>k__BackingField: 25
+  <NeutralSprite>k__BackingField: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  <HappySprite>k__BackingField: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  <AngrySprite>k__BackingField: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
