@@ -57,8 +57,9 @@ public sealed class CatStatusView : MonoBehaviour
         for (int index = 0; index < problems.Count; index++)
         {
             CatProblemSlot slot = problems[index];
-            string status = slot.IsResolved ? "OK" : $"{Mathf.RoundToInt(slot.Progress * 100f)}%";
-            _stringBuilder.Append(slot.Type).Append(": ").Append(status);
+            string problemName = GetProblemDisplayName(slot.Type);
+            string status = slot.IsResolved ? "Готово" : $"{Mathf.RoundToInt(slot.Progress * 100f)}%";
+            _stringBuilder.Append(problemName).Append(": ").Append(status);
 
             if (index < problems.Count - 1)
             {
@@ -67,6 +68,17 @@ public sealed class CatStatusView : MonoBehaviour
         }
 
         _problemsText.text = _stringBuilder.ToString();
+    }
+
+    private static string GetProblemDisplayName(CatProblemType problemType)
+    {
+        return problemType switch
+        {
+            CatProblemType.Hungry => "Голодный",
+            CatProblemType.Messy => "Растрёпанный",
+            CatProblemType.Dirty => "Грязный",
+            _ => string.Empty
+        };
     }
 
     private void OnDisable()

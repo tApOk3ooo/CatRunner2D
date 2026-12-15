@@ -30,8 +30,8 @@ public sealed class MainMenuController : MonoBehaviour
 
     private void RefreshStats()
     {
-        _highScoreText.text = $"Best: {GameRoot.Instance.ProgressService.HighScore}";
-        _coinsText.text = $"Coins: {GameRoot.Instance.WalletService.Coins}";
+        _highScoreText.text = $"Рекорд: {GameRoot.Instance.ProgressService.HighScore}";
+        _coinsText.text = $"Монеты: {GameRoot.Instance.WalletService.Coins}";
     }
 
     private void HandlePlayClicked()

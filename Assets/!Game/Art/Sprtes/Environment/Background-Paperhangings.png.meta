@@ -1,0 +1,2119 @@
+fileFormatVersion: 2
+guid: 650e55190937fc341973b20f5e593ea0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7561294322991460402
+    second: Background-Paperhangings_0
+  - first:
+      213: 5015238416619973191
+    second: Background-Paperhangings_1
+  - first:
+      213: 7568294986535880948
+    second: Background-Paperhangings_2
+  - first:
+      213: 4791555995146714123
+    second: Background-Paperhangings_3
+  - first:
+      213: 6824964824186521665
+    second: Background-Paperhangings_4
+  - first:
+      213: -9204547586760115439
+    second: Background-Paperhangings_5
+  - first:
+      213: 2534763578884568287
+    second: Background-Paperhangings_6
+  - first:
+      213: 8984265666887742499
+    second: Background-Paperhangings_7
+  - first:
+      213: 4531163244957223169
+    second: Background-Paperhangings_8
+  - first:
+      213: 1165616595857073962
+    second: Background-Paperhangings_9
+  - first:
+      213: 7256065215083714099
+    second: Background-Paperhangings_10
+  - first:
+      213: -4849801096718024982
+    second: Background-Paperhangings_11
+  - first:
+      213: -5738639445747039084
+    second: Background-Paperhangings_12
+  - first:
+      213: 6503608129149578527
+    second: Background-Paperhangings_13
+  - first:
+      213: 1977437166405214388
+    second: Background-Paperhangings_14
+  - first:
+      213: 7074113211471467386
+    second: Background-Paperhangings_15
+  - first:
+      213: -9088286703008486034
+    second: Background-Paperhangings_16
+  - first:
+      213: -119815089135630293
+    second: Background-Paperhangings_17
+  - first:
+      213: -9093776523750403813
+    second: Background-Paperhangings_18
+  - first:
+      213: 4972649871015042585
+    second: Background-Paperhangings_19
+  - first:
+      213: 6926305608634998496
+    second: Background-Paperhangings_20
+  - first:
+      213: 3337903910389157430
+    second: Background-Paperhangings_21
+  - first:
+      213: 3823771779663054722
+    second: Background-Paperhangings_22
+  - first:
+      213: -2378167737344821320
+    second: Background-Paperhangings_23
+  - first:
+      213: -8928794415932539042
+    second: Background-Paperhangings_24
+  - first:
+      213: -6140835118176266949
+    second: Background-Paperhangings_25
+  - first:
+      213: 8800994797937199684
+    second: Background-Paperhangings_26
+  - first:
+      213: 6158448201441720208
+    second: Background-Paperhangings_27
+  - first:
+      213: 8522038181452177890
+    second: Background-Paperhangings_28
+  - first:
+      213: 3493199041740636266
+    second: Background-Paperhangings_29
+  - first:
+      213: 7198564881722900270
+    second: Background-Paperhangings_30
+  - first:
+      213: -7314765474375937638
+    second: Background-Paperhangings_31
+  - first:
+      213: 4325559960401003354
+    second: Background-Paperhangings_32
+  - first:
+      213: -6181002145878805370
+    second: Background-Paperhangings_33
+  - first:
+      213: 36428452570164291
+    second: Background-Paperhangings_34
+  - first:
+      213: -4571543972527125742
+    second: Background-Paperhangings_35
+  - first:
+      213: 2495683436958557782
+    second: Background-Paperhangings_36
+  - first:
+      213: -7320676365824056626
+    second: Background-Paperhangings_37
+  - first:
+      213: 694955884401538071
+    second: Background-Paperhangings_38
+  - first:
+      213: 8842529026919328061
+    second: Background-Paperhangings_39
+  - first:
+      213: -4750712576544222396
+    second: Background-Paperhangings_40
+  - first:
+      213: 1667045602480164201
+    second: Background-Paperhangings_41
+  - first:
+      213: -3649336334820279696
+    second: Background-Paperhangings_42
+  - first:
+      213: 1791538625205180900
+    second: Background-Paperhangings_43
+  - first:
+      213: 4178084954064882407
+    second: Background-Paperhangings_44
+  - first:
+      213: 8301275123594625965
+    second: Background-Paperhangings_45
+  - first:
+      213: 6826031039542406143
+    second: Background-Paperhangings_46
+  - first:
+      213: 1585427880643284502
+    second: Background-Paperhangings_47
+  - first:
+      213: -5153046289617076195
+    second: Background-Paperhangings_48
+  - first:
+      213: -7849153540492864712
+    second: Background-Paperhangings_49
+  - first:
+      213: 5280548330736744877
+    second: Background-Paperhangings_50
+  - first:
+      213: 8605076387652826802
+    second: Background-Paperhangings_51
+  - first:
+      213: 8141358628749780147
+    second: Background-Paperhangings_52
+  - first:
+      213: 166585810684670623
+    second: Background-Paperhangings_53
+  - first:
+      213: -4484831675598055281
+    second: Background-Paperhangings_54
+  - first:
+      213: 833862538682837423
+    second: Background-Paperhangings_55
+  - first:
+      213: 3008264689642753142
+    second: Background-Paperhangings_56
+  - first:
+      213: -7661530197433247045
+    second: Background-Paperhangings_57
+  - first:
+      213: 3510133777052351500
+    second: Background-Paperhangings_58
+  - first:
+      213: 3836427861839534428
+    second: Background-Paperhangings_59
+  - first:
+      213: -2727343039326382397
+    second: Background-Paperhangings_60
+  - first:
+      213: 8018847293501429917
+    second: Background-Paperhangings_61
+  - first:
+      213: 8988005428795489327
+    second: Background-Paperhangings_62
+  - first:
+      213: 3380112551748103436
+    second: Background-Paperhangings_63
+  - first:
+      213: 3733822454833482128
+    second: Background-Paperhangings_64
+  - first:
+      213: 5290124265501219110
+    second: Background-Paperhangings_65
+  - first:
+      213: -3578588400433803210
+    second: Background-Paperhangings_66
+  - first:
+      213: 2998895933517406804
+    second: Background-Paperhangings_67
+  - first:
+      213: -2141610817269070458
+    second: Background-Paperhangings_68
+  - first:
+      213: 2705244524994855869
+    second: Background-Paperhangings_69
+  - first:
+      213: 3108144128257527490
+    second: Background-Paperhangings_70
+  - first:
+      213: -8767474737012202728
+    second: Background-Paperhangings_71
+  - first:
+      213: 1931411833229151070
+    second: Background-Paperhangings_72
+  - first:
+      213: 453472858337451799
+    second: Background-Paperhangings_73
+  - first:
+      213: 5693659076179163206
+    second: Background-Paperhangings_74
+  - first:
+      213: 2067116745586852666
+    second: Background-Paperhangings_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Background-Paperhangings_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 279
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf8aebefd2e01790800000000000000
+      internalID: -7561294322991460402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1969
+        width: 52
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74aa68e94c4b99540800000000000000
+      internalID: 5015238416619973191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_2
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2043
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f847d3113cf70960800000000000000
+      internalID: 7568294986535880948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_3
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1920
+        width: 132
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cfc147ac60f7240800000000000000
+      internalID: 4791555995146714123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_4
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 0
+        width: 1765
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1488c2ee85527be50800000000000000
+      internalID: 6824964824186521665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_5
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1975
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bfbf4dcb0e24080800000000000000
+      internalID: -9204547586760115439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_6
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1974
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd433059b0a4d2320800000000000000
+      internalID: 2534763578884568287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_7
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1945
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324f49af5068eac70800000000000000
+      internalID: 8984265666887742499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1920
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1094bf2d6fce1ee30800000000000000
+      internalID: 4531163244957223169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_9
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1588
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a276c544e1a1d2010800000000000000
+      internalID: 1165616595857073962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1584
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336122c6ed8b2b460800000000000000
+      internalID: 7256065215083714099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_11
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1580
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee72de099b02bcb0800000000000000
+      internalID: -4849801096718024982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_12
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1584
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494043624d14c50b0800000000000000
+      internalID: -5738639445747039084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_13
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1030
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dad48c225714a50800000000000000
+      internalID: 6503608129149578527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_14
+      rect:
+        serializedVersion: 2
+        x: 1855
+        y: 355
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0ec3d30a4417b10800000000000000
+      internalID: 1977437166405214388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_15
+      rect:
+        serializedVersion: 2
+        x: 1909
+        y: 353
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7397ae4c7c4c2260800000000000000
+      internalID: 7074113211471467386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_16
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 357
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6de54a356befd180800000000000000
+      internalID: -9088286703008486034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28c65dafc4565ef0800000000000000
+      internalID: -119815089135630293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 254
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b11121bbe6a6cc180800000000000000
+      internalID: -9093776523750403813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_19
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 254
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e5e3226b6620540800000000000000
+      internalID: 4972649871015042585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_20
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 258
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee1c70014e2f1060800000000000000
+      internalID: 6926305608634998496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 255
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e0229ebed925e20800000000000000
+      internalID: 3337903910389157430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 222
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287caf4ac24c01530800000000000000
+      internalID: 3823771779663054722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 249
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7744ffa0d0ffed0800000000000000
+      internalID: -2378167737344821320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_24
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 246
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f79d519cc861480800000000000000
+      internalID: -8928794415932539042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_25
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 236
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b351cdcdefe57caa0800000000000000
+      internalID: -6140835118176266949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_26
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 233
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a8b19932a632a70800000000000000
+      internalID: 8800994797937199684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_27
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 241
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097b396a204377550800000000000000
+      internalID: 6158448201441720208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_28
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 229
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1e5c7039c544670800000000000000
+      internalID: 8522038181452177890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_29
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 224
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a608fac45065a7030800000000000000
+      internalID: 3493199041740636266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_30
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 229
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ff1bbce9076e360800000000000000
+      internalID: 7198564881722900270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_31
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 219
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91d78c6e8bbc7a90800000000000000
+      internalID: -7314765474375937638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_32
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 227
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53ca5ebdd9770c30800000000000000
+      internalID: 4325559960401003354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 205
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68477f2fb4ba83aa0800000000000000
+      internalID: -6181002145878805370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_34
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 210
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c692f0c7b618000800000000000000
+      internalID: 36428452570164291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_35
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 217
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b41726afc9e80c0800000000000000
+      internalID: -4571543972527125742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_36
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 212
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656adbbfcd272a220800000000000000
+      internalID: 2495683436958557782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_37
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 218
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2a573c1abb76a90800000000000000
+      internalID: -7320676365824056626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_38
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 202
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7143250e1baf4a900800000000000000
+      internalID: 694955884401538071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d396b9ddc49f6ba70800000000000000
+      internalID: 8842529026919328061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_40
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 196
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443d91df414121eb0800000000000000
+      internalID: -4750712576544222396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_41
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 190
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d0530a429822710800000000000000
+      internalID: 1667045602480164201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_42
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 192
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a7c1140f3fa5dc0800000000000000
+      internalID: -3649336334820279696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_43
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 185
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e91fbc33e2dcd810800000000000000
+      internalID: 1791538625205180900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_44
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 198
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea0178112a8bf930800000000000000
+      internalID: 4178084954064882407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_45
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 192
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da305ac2ebd043370800000000000000
+      internalID: 8301275123594625965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_46
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 191
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb27b9801feabe50800000000000000
+      internalID: 6826031039542406143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_47
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 158
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e4ebae142900610800000000000000
+      internalID: 1585427880643284502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_48
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 174
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10ca3c93b3bc78b0800000000000000
+      internalID: -5153046289617076195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_49
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 178
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8335c670174321390800000000000000
+      internalID: -7849153540492864712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_50
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 154
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da978d0bab6484940800000000000000
+      internalID: 5280548330736744877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_51
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 159
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6f527026f5b6770800000000000000
+      internalID: 8605076387652826802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_52
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 165
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b421bfb98aebf070800000000000000
+      internalID: 8141358628749780147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_53
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 158
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92fa7689e4df4200800000000000000
+      internalID: 166585810684670623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_54
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 149
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88de8a4a5da2c1c0800000000000000
+      internalID: -4484831675598055281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_55
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 150
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa922b99f89729b00800000000000000
+      internalID: 833862538682837423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_56
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cc188fbc08fb920800000000000000
+      internalID: 3008264689642753142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 142
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba1012c0e6cca590800000000000000
+      internalID: -7661530197433247045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_58
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 137
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c3e4f921086b030800000000000000
+      internalID: 3510133777052351500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 117
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c595b5760dabd3530800000000000000
+      internalID: 3836427861839534428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_60
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 120
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c61150b4f7862ad0800000000000000
+      internalID: -2727343039326382397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_61
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 118
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d985145b02ba84f60800000000000000
+      internalID: 8018847293501429917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_62
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 128
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c33a6215fcbbc70800000000000000
+      internalID: 8988005428795489327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_63
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 120
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0de8cb057298ee20800000000000000
+      internalID: 3380112551748103436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_64
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0990ab27db331d330800000000000000
+      internalID: 3733822454833482128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629dfdebdfb4a6940800000000000000
+      internalID: 5290124265501219110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_66
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 107
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6305fca5fcc465ec0800000000000000
+      internalID: -3578588400433803210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_67
+      rect:
+        serializedVersion: 2
+        x: 1563
+        y: 100
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4522ba376f73e9920800000000000000
+      internalID: 2998895933517406804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_68
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6850b85fe487742e0800000000000000
+      internalID: -2141610817269070458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_69
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 67
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db383eeff85fa8520800000000000000
+      internalID: 2705244524994855869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_70
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 65
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce8183fd98522b20800000000000000
+      internalID: 3108144128257527490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_71
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 64
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8132d23cd2ca35680800000000000000
+      internalID: -8767474737012202728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_72
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 68
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5b0c9a44d0cdca10800000000000000
+      internalID: 1931411833229151070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_73
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 70
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f1c7c792f0b4600800000000000000
+      internalID: 453472858337451799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_74
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64876d373c0f30f40800000000000000
+      internalID: 5693659076179163206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Background-Paperhangings_75
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 16
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3347f16abfdfac10800000000000000
+      internalID: 2067116745586852666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Background-Paperhangings_0: -7561294322991460402
+      Background-Paperhangings_1: 5015238416619973191
+      Background-Paperhangings_10: 7256065215083714099
+      Background-Paperhangings_11: -4849801096718024982
+      Background-Paperhangings_12: -5738639445747039084
+      Background-Paperhangings_13: 6503608129149578527
+      Background-Paperhangings_14: 1977437166405214388
+      Background-Paperhangings_15: 7074113211471467386
+      Background-Paperhangings_16: -9088286703008486034
+      Background-Paperhangings_17: -119815089135630293
+      Background-Paperhangings_18: -9093776523750403813
+      Background-Paperhangings_19: 4972649871015042585
+      Background-Paperhangings_2: 7568294986535880948
+      Background-Paperhangings_20: 6926305608634998496
+      Background-Paperhangings_21: 3337903910389157430
+      Background-Paperhangings_22: 3823771779663054722
+      Background-Paperhangings_23: -2378167737344821320
+      Background-Paperhangings_24: -8928794415932539042
+      Background-Paperhangings_25: -6140835118176266949
+      Background-Paperhangings_26: 8800994797937199684
+      Background-Paperhangings_27: 6158448201441720208
+      Background-Paperhangings_28: 8522038181452177890
+      Background-Paperhangings_29: 3493199041740636266
+      Background-Paperhangings_3: 4791555995146714123
+      Background-Paperhangings_30: 7198564881722900270
+      Background-Paperhangings_31: -7314765474375937638
+      Background-Paperhangings_32: 4325559960401003354
+      Background-Paperhangings_33: -6181002145878805370
+      Background-Paperhangings_34: 36428452570164291
+      Background-Paperhangings_35: -4571543972527125742
+      Background-Paperhangings_36: 2495683436958557782
+      Background-Paperhangings_37: -7320676365824056626
+      Background-Paperhangings_38: 694955884401538071
+      Background-Paperhangings_39: 8842529026919328061
+      Background-Paperhangings_4: 6824964824186521665
+      Background-Paperhangings_40: -4750712576544222396
+      Background-Paperhangings_41: 1667045602480164201
+      Background-Paperhangings_42: -3649336334820279696
+      Background-Paperhangings_43: 1791538625205180900
+      Background-Paperhangings_44: 4178084954064882407
+      Background-Paperhangings_45: 8301275123594625965
+      Background-Paperhangings_46: 6826031039542406143
+      Background-Paperhangings_47: 1585427880643284502
+      Background-Paperhangings_48: -5153046289617076195
+      Background-Paperhangings_49: -7849153540492864712
+      Background-Paperhangings_5: -9204547586760115439
+      Background-Paperhangings_50: 5280548330736744877
+      Background-Paperhangings_51: 8605076387652826802
+      Background-Paperhangings_52: 8141358628749780147
+      Background-Paperhangings_53: 166585810684670623
+      Background-Paperhangings_54: -4484831675598055281
+      Background-Paperhangings_55: 833862538682837423
+      Background-Paperhangings_56: 3008264689642753142
+      Background-Paperhangings_57: -7661530197433247045
+      Background-Paperhangings_58: 3510133777052351500
+      Background-Paperhangings_59: 3836427861839534428
+      Background-Paperhangings_6: 2534763578884568287
+      Background-Paperhangings_60: -2727343039326382397
+      Background-Paperhangings_61: 8018847293501429917
+      Background-Paperhangings_62: 8988005428795489327
+      Background-Paperhangings_63: 3380112551748103436
+      Background-Paperhangings_64: 3733822454833482128
+      Background-Paperhangings_65: 5290124265501219110
+      Background-Paperhangings_66: -3578588400433803210
+      Background-Paperhangings_67: 2998895933517406804
+      Background-Paperhangings_68: -2141610817269070458
+      Background-Paperhangings_69: 2705244524994855869
+      Background-Paperhangings_7: 8984265666887742499
+      Background-Paperhangings_70: 3108144128257527490
+      Background-Paperhangings_71: -8767474737012202728
+      Background-Paperhangings_72: 1931411833229151070
+      Background-Paperhangings_73: 453472858337451799
+      Background-Paperhangings_74: 5693659076179163206
+      Background-Paperhangings_75: 2067116745586852666
+      Background-Paperhangings_8: 4531163244957223169
+      Background-Paperhangings_9: 1165616595857073962
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

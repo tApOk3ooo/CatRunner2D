@@ -50,23 +50,23 @@ public sealed class GameplayHudView : MonoBehaviour
 
     private void HandleScoreChanged(int score)
     {
-        _scoreText.text = $"Score: {score}";
+        _scoreText.text = $"Счёт: {score}";
     }
 
     private void HandleCoinsChanged(int coins)
     {
-        _coinsText.text = $"Coins: {coins}";
+        _coinsText.text = $"Монеты: {coins}";
     }
 
     private void HandleMistakesChanged(int mistakes, int maxMistakes)
     {
-        _mistakesText.text = $"Mistakes: {mistakes} / {maxMistakes}";
+        _mistakesText.text = $"Ошибки: {mistakes} / {maxMistakes}";
     }
 
     private void HandleGameOver(int finalScore, int highScore)
     {
-        _finalScoreText.text = $"Score: {finalScore}";
-        _highScoreText.text = $"Best: {highScore}";
+        _finalScoreText.text = $"Счёт: {finalScore}";
+        _highScoreText.text = $"Рекорд: {highScore}";
         _gameOverPanel.SetActive(true);
     }
 
