@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ToolDataSO
   <ProblemType>k__BackingField: 2
   <DisplayName>k__BackingField: "\u041C\u044B\u043B\u043E"
-  <Icon>k__BackingField: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  <Icon>k__BackingField: {fileID: -104799707, guid: c92069a9c3ad3364883d75c448a118f6, type: 3}
   <RubSensitivity>k__BackingField: 0.08

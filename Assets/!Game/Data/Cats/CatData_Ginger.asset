@@ -15,6 +15,9 @@ MonoBehaviour:
   <Id>k__BackingField: cat_ginger
   <DisplayName>k__BackingField: "\u0420\u044B\u0436\u0438\u0439 \u043A\u043E\u0442\u0438\u043A"
   <BaseRewardCoins>k__BackingField: 25
-  <NeutralSprite>k__BackingField: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
-  <HappySprite>k__BackingField: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
-  <AngrySprite>k__BackingField: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  <NeutralSprite>k__BackingField: {fileID: 5549599729879040118, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <HappySprite>k__BackingField: {fileID: -5038965507882792654, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <AngrySprite>k__BackingField: {fileID: 3595269443852855581, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <HungrySprite>k__BackingField: {fileID: -7638220768359407462, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <MessySprite>k__BackingField: {fileID: 1268177885609184701, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <DirtySprite>k__BackingField: {fileID: 3597275296759296675, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
