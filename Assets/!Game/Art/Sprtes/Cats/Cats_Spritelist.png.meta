@@ -1,0 +1,931 @@
+fileFormatVersion: 2
+guid: d030505e4e4a2054eb590fa8fa1cdead
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5549599729879040118
+    second: Cats_Spritelist_0
+  - first:
+      213: 4753456293626820616
+    second: Cats_Spritelist_1
+  - first:
+      213: -5038965507882792654
+    second: Cats_Spritelist_2
+  - first:
+      213: 3595269443852855581
+    second: Cats_Spritelist_3
+  - first:
+      213: -7638220768359407462
+    second: Cats_Spritelist_4
+  - first:
+      213: 1268177885609184701
+    second: Cats_Spritelist_5
+  - first:
+      213: 3597275296759296675
+    second: Cats_Spritelist_6
+  - first:
+      213: 8885986292970746313
+    second: Cats_Spritelist_7
+  - first:
+      213: -4101523839531850116
+    second: Cats_Spritelist_8
+  - first:
+      213: -2146984569332861111
+    second: Cats_Spritelist_9
+  - first:
+      213: 2653777341263000384
+    second: Cats_Spritelist_10
+  - first:
+      213: -1604965064653873459
+    second: Cats_Spritelist_11
+  - first:
+      213: -6902619888952010202
+    second: Cats_Spritelist_12
+  - first:
+      213: -2120224819360715752
+    second: Cats_Spritelist_13
+  - first:
+      213: 1030256936814613018
+    second: Cats_Spritelist_14
+  - first:
+      213: 7985763743797667580
+    second: Cats_Spritelist_15
+  - first:
+      213: 4919010284374847842
+    second: Cats_Spritelist_16
+  - first:
+      213: -563677668189286845
+    second: Cats_Spritelist_17
+  - first:
+      213: 4581541568085355854
+    second: Cats_Spritelist_18
+  - first:
+      213: 1360352722890467704
+    second: Cats_Spritelist_19
+  - first:
+      213: 2551542509899599664
+    second: Cats_Spritelist_20
+  - first:
+      213: -6363659068956809118
+    second: Cats_Spritelist_21
+  - first:
+      213: -3099620345026499586
+    second: Cats_Spritelist_22
+  - first:
+      213: 47816508453997977
+    second: Cats_Spritelist_23
+  - first:
+      213: -1242866547086899200
+    second: Cats_Spritelist_24
+  - first:
+      213: 3049384275294573225
+    second: Cats_Spritelist_25
+  - first:
+      213: -5544476801535274550
+    second: Cats_Spritelist_26
+  - first:
+      213: -5696504648594221015
+    second: Cats_Spritelist_27
+  - first:
+      213: -1592639847523425521
+    second: Cats_Spritelist_28
+  - first:
+      213: -3872520260077309019
+    second: Cats_Spritelist_29
+  - first:
+      213: 1788099007834199135
+    second: Cats_Spritelist_30
+  - first:
+      213: 4207265200486821466
+    second: Cats_Spritelist_31
+  - first:
+      213: -8558075315404089604
+    second: Cats_Spritelist_32
+  - first:
+      213: -4306328839453890914
+    second: Cats_Spritelist_33
+  - first:
+      213: -2745544863927198689
+    second: Cats_Spritelist_34
+  - first:
+      213: -5962918526532701436
+    second: Cats_Spritelist_35
+  - first:
+      213: 2298908773737387059
+    second: Cats_Spritelist_36
+  - first:
+      213: -1799435405512938756
+    second: Cats_Spritelist_37
+  - first:
+      213: 1537928844653093768
+    second: Cats_Spritelist_38
+  - first:
+      213: 1687333192751559059
+    second: Cats_Spritelist_39
+  - first:
+      213: 2192107991277290375
+    second: Cats_Spritelist_40
+  - first:
+      213: -4817737230374116307
+    second: Cats_Spritelist_41
+  - first:
+      213: 2391748838563104875
+    second: Cats_Spritelist_42
+  - first:
+      213: 3402590265878409859
+    second: Cats_Spritelist_43
+  - first:
+      213: 7295248862874849020
+    second: Cats_Spritelist_44
+  - first:
+      213: -8905583087028474063
+    second: Cats_Spritelist_45
+  - first:
+      213: -1905352154687884063
+    second: Cats_Spritelist_46
+  - first:
+      213: -599468483644257146
+    second: Cats_Spritelist_47
+  - first:
+      213: 5029977592459340436
+    second: Cats_Spritelist_48
+  - first:
+      213: -6613139081596814245
+    second: Cats_Spritelist_49
+  - first:
+      213: -3419380108094502256
+    second: Cats_Spritelist_50
+  - first:
+      213: 6694739616422922143
+    second: Cats_Spritelist_51
+  - first:
+      213: -3027238303753889769
+    second: Cats_Spritelist_52
+  - first:
+      213: -839042269227092504
+    second: Cats_Spritelist_53
+  - first:
+      213: -5157838151465303460
+    second: Cats_Spritelist_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cats_Spritelist_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6704b012d83240d40800000000000000
+      internalID: 5549599729879040118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808b8fc605ba7f140800000000000000
+      internalID: 4753456293626820616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_2
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2394333719ff11ab0800000000000000
+      internalID: -5038965507882792654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_3
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d196aa8b286f4e130800000000000000
+      internalID: 3595269443852855581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_4
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1494
+        width: 208
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a902de12ea69ff590800000000000000
+      internalID: -7638220768359407462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_5
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdcdbf5119799110800000000000000
+      internalID: 1268177885609184701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_6
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a230aeb2d61ce130800000000000000
+      internalID: 3597275296759296675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_7
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1f287147d515b70800000000000000
+      internalID: 8885986292970746313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_8
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 1494
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7668ea7cc57417c0800000000000000
+      internalID: -4101523839531850116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_9
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9477baec8e06432e0800000000000000
+      internalID: -2146984569332861111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_10
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04336fa7e6c14d420800000000000000
+      internalID: 2653777341263000384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_11
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dced464f6c40ab9e0800000000000000
+      internalID: -1604965064653873459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_12
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a187b58c7f430a0800000000000000
+      internalID: -6902619888952010202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_13
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 868
+        width: 208
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ca90e92c27392e0800000000000000
+      internalID: -2120224819360715752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_14
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12973ab9353c4e00800000000000000
+      internalID: 1030256936814613018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_15
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6e04980d123de60800000000000000
+      internalID: 7985763743797667580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_16
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261f7a6aac5d34440800000000000000
+      internalID: 4919010284374847842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_17
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 868
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ec1c3b52a6d28f0800000000000000
+      internalID: -563677668189286845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_18
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4de96938c7e49f30800000000000000
+      internalID: 4581541568085355854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_19
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8792f111891f0e210800000000000000
+      internalID: 1360352722890467704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_20
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fcfd3e466e86320800000000000000
+      internalID: 2551542509899599664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_21
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268e22bfacdbfa7a0800000000000000
+      internalID: -6363659068956809118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_22
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 228
+        width: 208
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb2f1cf7bfebf4d0800000000000000
+      internalID: -3099620345026499586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_23
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dccc07cd0e9a000800000000000000
+      internalID: 47816508453997977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_24
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0084badd57370cee0800000000000000
+      internalID: -1242866547086899200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_25
+      rect:
+        serializedVersion: 2
+        x: 1569
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2589097d6915a20800000000000000
+      internalID: 3049384275294573225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cats_Spritelist_26
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 229
+        width: 224
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1981399bf0e03b0800000000000000
+      internalID: -5544476801535274550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0830716d5a8366e4ca41a0aecb92f137
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":9.0,"y":3.0},"gridSpriteSize":{"x":224.0,"y":682.0},"gridSpriteOffset":{"x":24.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Cats_Spritelist_0: 5549599729879040118
+      Cats_Spritelist_1: 4753456293626820616
+      Cats_Spritelist_10: 2653777341263000384
+      Cats_Spritelist_11: -1604965064653873459
+      Cats_Spritelist_12: -6902619888952010202
+      Cats_Spritelist_13: -2120224819360715752
+      Cats_Spritelist_14: 1030256936814613018
+      Cats_Spritelist_15: 7985763743797667580
+      Cats_Spritelist_16: 4919010284374847842
+      Cats_Spritelist_17: -563677668189286845
+      Cats_Spritelist_18: 4581541568085355854
+      Cats_Spritelist_19: 1360352722890467704
+      Cats_Spritelist_2: -5038965507882792654
+      Cats_Spritelist_20: 2551542509899599664
+      Cats_Spritelist_21: -6363659068956809118
+      Cats_Spritelist_22: -3099620345026499586
+      Cats_Spritelist_23: 47816508453997977
+      Cats_Spritelist_24: -1242866547086899200
+      Cats_Spritelist_25: 3049384275294573225
+      Cats_Spritelist_26: -5544476801535274550
+      Cats_Spritelist_3: 3595269443852855581
+      Cats_Spritelist_4: -7638220768359407462
+      Cats_Spritelist_5: 1268177885609184701
+      Cats_Spritelist_6: 3597275296759296675
+      Cats_Spritelist_7: 8885986292970746313
+      Cats_Spritelist_8: -4101523839531850116
+      Cats_Spritelist_9: -2146984569332861111
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
