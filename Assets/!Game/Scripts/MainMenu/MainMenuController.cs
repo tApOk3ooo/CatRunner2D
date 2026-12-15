@@ -5,90 +5,67 @@ using UnityEngine.UI;
 
 public sealed class MainMenuController : MonoBehaviour
 {
-    [Header("References")]
-    [SerializeField] private MenuCatController _menuCat;
-    [SerializeField] private Transform _tableRoot;
-
     [Header("UI")]
-    [SerializeField] private Button _playButton;
     [SerializeField] private TMP_Text _highScoreText;
     [SerializeField] private TMP_Text _coinsText;
-    [SerializeField] private GameObject _speechBubbleRoot;
-    [SerializeField] private TMP_Text _speechBubbleText;
+    [SerializeField] private Button _playButton;
 
-    [Header("Transition")]
-    [SerializeField] private Vector3 _tableFlyOffset = new(0f, -10f, 0f);
-    [SerializeField] private float _transitionDuration = 0.45f;
-    [SerializeField] private float _bubbleVisibleDuration = 2.5f;
+    [Header("Transition Animation")]
+    [SerializeField] private Transform _tableRoot;
+    [SerializeField] private float _flyAwayDuration = 0.45f;
+    [SerializeField] private Vector3 _flyAwayOffset = new(0f, -10f, 0f);
 
-    private bool _isStartingGame;
-    private int _bubbleVersion;
+    private bool _isTransitioning;
 
     private void OnEnable()
     {
-        _menuCat.TipRequested += HandleTipRequested;
         _playButton.onClick.AddListener(HandlePlayClicked);
-
-        _speechBubbleRoot.SetActive(false);
-        _highScoreText.text = $"Best: {GameRoot.Instance.ProgressService.HighScore}";
-        _coinsText.text = $"Coins: {GameRoot.Instance.WalletService.Coins}";
+        RefreshStats();
     }
 
     private void OnDisable()
     {
-        _menuCat.TipRequested -= HandleTipRequested;
         _playButton.onClick.RemoveListener(HandlePlayClicked);
     }
 
-    private void HandleTipRequested(string tipText)
+    private void RefreshStats()
     {
-        _speechBubbleText.text = tipText;
-        _speechBubbleRoot.SetActive(true);
-
-        _bubbleVersion++;
-        _ = HideBubbleAfterDelayAsync(_bubbleVersion, destroyCancellationToken);
+        _highScoreText.text = $"Best: {GameRoot.Instance.ProgressService.HighScore}";
+        _coinsText.text = $"Coins: {GameRoot.Instance.WalletService.Coins}";
     }
 
     private void HandlePlayClicked()
     {
-        if (_isStartingGame)
+        if (_isTransitioning)
         {
             return;
         }
 
-        _isStartingGame = true;
-        _playButton.interactable = false;
-        _speechBubbleRoot.SetActive(false);
-
-        _ = PlayAndLoadGameplayAsync(destroyCancellationToken);
+        _ = StartGameTransitionAsync(destroyCancellationToken);
     }
 
-    private async Awaitable PlayAndLoadGameplayAsync(CancellationToken cancellationToken)
+    private async Awaitable StartGameTransitionAsync(CancellationToken cancellationToken)
     {
+        _isTransitioning = true;
+        _playButton.interactable = false;
+
         Vector3 startPosition = _tableRoot.position;
-        Vector3 endPosition = startPosition + _tableFlyOffset;
+        Vector3 endPosition = startPosition + _flyAwayOffset;
         float elapsed = 0f;
 
-        while (elapsed < _transitionDuration)
+        while (elapsed < _flyAwayDuration)
         {
             await Awaitable.NextFrameAsync(cancellationToken);
             elapsed += Time.deltaTime;
-            float normalizedTime = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / _transitionDuration));
+            float normalizedTime = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / _flyAwayDuration));
             _tableRoot.position = Vector3.Lerp(startPosition, endPosition, normalizedTime);
         }
 
-        _tableRoot.position = endPosition;
-        await GameRoot.Instance.SceneLoader.LoadSceneAsync(SceneLoader.GameplayScene);
-    }
-
-    private async Awaitable HideBubbleAfterDelayAsync(int version, CancellationToken cancellationToken)
-    {
-        await Awaitable.WaitForSecondsAsync(_bubbleVisibleDuration, cancellationToken);
-        if (cancellationToken.IsCancellationRequested || version != _bubbleVersion)
+        if (cancellationToken.IsCancellationRequested)
         {
             return;
         }
 
-        _speechBubbleRoot.SetActive(false);
+        await GameRoot.Instance.SceneLoader.LoadSceneAsync(SceneLoader.GameplayScene);
     }
 }

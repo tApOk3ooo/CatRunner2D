@@ -9,6 +9,7 @@ public sealed class GameplayController : MonoBehaviour
     [SerializeField] private Transform _catSpawnAnchor;
     [SerializeField] private CatStatusView _catStatusView;
     [SerializeField] private ToolTrayController _toolTrayController;
+    [SerializeField] private TutorialController _tutorialController;
 
     [Header("Configs")]
     [SerializeField] private DifficultyConfigSO _difficultyConfig;
@@ -21,6 +22,7 @@ public sealed class GameplayController : MonoBehaviour
         CatProblemType.Dirty
     };
     private readonly List<CatProblemType> _selectedProblems = new(3);
+    private readonly List<CatDataSO> _unlockedCats = new();
 
     private CatController _currentCat;
     private bool _isGameOver;
@@ -42,6 +44,19 @@ public sealed class GameplayController : MonoBehaviour
         ScoreChanged?.Invoke(CurrentScore);
         MistakesChanged?.Invoke(MistakesCount, MaxMistakes);
 
+        if (_tutorialController != null && !GameRoot.Instance.ProgressService.IsTutorialCompleted)
+        {
+            _tutorialController.TutorialCompleted += HandleTutorialCompleted;
+            _tutorialController.BeginTutorial();
+            return;
+        }
+
+        SpawnNextCat();
+    }
+
+    private void HandleTutorialCompleted()
+    {
+        _tutorialController.TutorialCompleted -= HandleTutorialCompleted;
         SpawnNextCat();
     }
 
@@ -114,8 +129,25 @@ public sealed class GameplayController : MonoBehaviour
 
     private CatDataSO PickCatData()
     {
-        int randomIndex = UnityEngine.Random.Range(0, _availableCats.Count);
-        return _availableCats[randomIndex];
+        _unlockedCats.Clear();
+        ProgressService progress = GameRoot.Instance.ProgressService;
+
+        for (int index = 0; index < _availableCats.Count; index++)
+        {
+            CatDataSO candidate = _availableCats[index];
+            if (progress.IsCatUnlocked(candidate.Id))
+            {
+                _unlockedCats.Add(candidate);
+            }
+        }
+
+        if (_unlockedCats.Count == 0)
+        {
+            return _availableCats[0];
+        }
+
+        int randomIndex = UnityEngine.Random.Range(0, _unlockedCats.Count);
+        return _unlockedCats[randomIndex];
     }
 
     private void FillRandomProblems(int count)

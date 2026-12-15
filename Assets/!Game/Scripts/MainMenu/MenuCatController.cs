@@ -1,34 +1,42 @@
 using System;
-using System.Threading;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 [RequireComponent(typeof(SpriteRenderer), typeof(Collider2D))]
 public sealed class MenuCatController : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private Camera _worldCamera;
-    [SerializeField] private MenuCatTipsSO _tipsConfig;
 
     [Header("Visuals")]
     [SerializeField] private Sprite _sleepingSprite;
     [SerializeField] private Sprite _awakeSprite;
-    [SerializeField] private float _awakeDuration = 2f;
-    [SerializeField] private float _pokeScale = 1.12f;
+
+    [Header("Tips")]
+    [SerializeField] private float _awakeDuration = 3.5f;
+    [SerializeField] private string[] _tips =
+    {
+        "Мур... Води по котику быстрее, чтобы помочь ему быстрее!",
+        "Голодному — рыбку, растрёпанному - расчёску, грязному — мыло.",
+        "Не допускай двух ошибок подряд!"
+    };
 
     private SpriteRenderer _spriteRenderer;
     private Collider2D _hitCollider;
     private Vector3 _baseScale;
+    private float _awakeTimer;
     private int _tipIndex;
-    private int _reactionVersion;
+    private bool _isAwake;
 
-    public event Action<string> TipRequested;
+    public event Action<string> TipTriggered;
+    public event Action TipHidden;
 
     private void Awake()
     {
         _spriteRenderer = GetComponent<SpriteRenderer>();
         _hitCollider = GetComponent<Collider2D>();
         _baseScale = transform.localScale;
-        _spriteRenderer.sprite = _sleepingSprite;
+        SetSleepingState();
     }
 
     private void OnEnable()
@@ -44,40 +52,53 @@ public sealed class MenuCatController : MonoBehaviour
         }
     }
 
-    private void HandlePointerDown(Vector2 screenPosition)
+    private void Update()
     {
-        Vector3 worldPosition = GameRoot.Instance.InputReader.GetWorldPosition(_worldCamera);
-        if (!_hitCollider.OverlapPoint(worldPosition))
+        if (!_isAwake)
         {
             return;
         }
 
-        string tip = _tipsConfig.GetNextTip(ref _tipIndex);
-        TipRequested?.Invoke(tip);
+        transform.localScale = Vector3.Lerp(transform.localScale, _baseScale, Time.deltaTime * 10f);
 
-        _reactionVersion++;
-        _ = PlayPokeReactionAsync(_reactionVersion, destroyCancellationToken);
+        _awakeTimer -= Time.deltaTime;
+        if (_awakeTimer <= 0f)
+        {
+            SetSleepingState();
+        }
     }
 
-    private async Awaitable PlayPokeReactionAsync(int version, CancellationToken cancellationToken)
+    private void HandlePointerDown(Vector2 screenPosition)
     {
+        if (EventSystem.current.IsPointerOverGameObject())
+        {
+            return;
+        }
+
+        Vector3 worldPosition = GameRoot.Instance.InputReader.GetWorldPosition(_worldCamera);
+        if (_hitCollider.OverlapPoint(worldPosition))
+        {
+            WakeUpAndSpeak();
+        }
+    }
+
+    private void WakeUpAndSpeak()
+    {
+        _isAwake = true;
+        _awakeTimer = _awakeDuration;
         _spriteRenderer.sprite = _awakeSprite;
-        transform.localScale = _baseScale * _pokeScale;
+        transform.localScale = new Vector3(_baseScale.x * 1.12f, _baseScale.y * 0.9f, _baseScale.z);
 
-        await Awaitable.WaitForSecondsAsync(0.12f, cancellationToken);
-        if (cancellationToken.IsCancellationRequested || version != _reactionVersion)
-        {
-            return;
-        }
+        string tip = _tips[_tipIndex];
+        _tipIndex = (_tipIndex + 1) % _tips.Length;
+        TipTriggered?.Invoke(tip);
+    }
 
-        transform.localScale = _baseScale;
-
-        await Awaitable.WaitForSecondsAsync(_awakeDuration, cancellationToken);
-        if (cancellationToken.IsCancellationRequested || version != _reactionVersion)
-        {
-            return;
-        }
-
+    private void SetSleepingState()
+    {
+        _isAwake = false;
         _spriteRenderer.sprite = _sleepingSprite;
+        transform.localScale = _baseScale;
+        TipHidden?.Invoke();
     }
 }

@@ -37,6 +37,7 @@ public sealed class CatController : MonoBehaviour
 
     public event Action<CatController> Activated;
     public event Action ProblemsUpdated;
+    public event Action<CatProblemType> RubApplied;
     public event Action<CatProblemType> ProblemResolved;
     public event Action WrongToolApplied;
     public event Action<CatController> Solved;
@@ -113,6 +114,7 @@ public sealed class CatController : MonoBehaviour
         }
 
         matchingSlot.AddProgress(progressDelta);
+        RubApplied?.Invoke(toolType);
         ProblemsUpdated?.Invoke();
 
         if (matchingSlot.IsResolved)

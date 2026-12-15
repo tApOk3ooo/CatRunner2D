@@ -8,6 +8,7 @@ public class GameRoot : MonoBehaviour
     public SaveService SaveService { get; private set; }
     public SceneLoader SceneLoader { get; private set; }
     public InputReader InputReader { get; private set; }
+    public AudioService AudioService { get; private set; }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
 
@@ -37,6 +38,7 @@ public class GameRoot : MonoBehaviour
         ProgressService = new ProgressService(SaveService);
         SceneLoader = new SceneLoader();
         InputReader = new InputReader();
+        AudioService = new AudioService(gameObject);
     }
 
     private void OnApplicationPause(bool pauseStatus)
