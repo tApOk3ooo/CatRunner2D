@@ -19,6 +19,9 @@ public sealed class CatController : MonoBehaviour
     [SerializeField] private float _leaveDuration = 0.3f;
     [SerializeField] private float _verticalOffset = 8f;
 
+    [Header("Problem Visual Cycle")]
+    [SerializeField] private float _problemSpriteCycleInterval = 0.8f;
+
     private SpriteRenderer _spriteRenderer;
     private Collider2D _hitCollider;
 
@@ -27,6 +30,8 @@ public sealed class CatController : MonoBehaviour
     private Vector3 _targetPosition;
     private float _maxTime;
     private float _remainingTime;
+    private int _visualProblemIndex;
+    private float _visualCycleTimer;
 
     public CatState State { get; private set; }
     public IReadOnlyList<CatProblemSlot> Problems => _problems;
@@ -63,7 +68,10 @@ public sealed class CatController : MonoBehaviour
             _problems.Add(new CatProblemSlot(problemTypes[index]));
         }
 
-        _spriteRenderer.sprite = _data.NeutralSprite;
+        _visualProblemIndex = 0;
+        _visualCycleTimer = 0f;
+        ApplyCurrentProblemSprite();
+
         transform.position = _targetPosition + Vector3.up * _verticalOffset;
         ProblemsUpdated?.Invoke();
 
@@ -82,7 +90,10 @@ public sealed class CatController : MonoBehaviour
         {
             _remainingTime = 0f;
             HandleTimeExpired();
+            return;
         }
+
+        UpdateProblemVisualCycle();
     }
 
     public bool ContainsWorldPoint(Vector2 worldPoint)
@@ -121,6 +132,11 @@ public sealed class CatController : MonoBehaviour
         {
             ProblemResolved?.Invoke(matchingSlot.Type);
             CheckAllProblemsResolved();
+
+            if (State == CatState.Active)
+            {
+                AdvanceToNextUnresolvedVisual();
+            }
         }
 
         return true;
@@ -150,6 +166,56 @@ public sealed class CatController : MonoBehaviour
 
         Failed?.Invoke(this);
         _ = LeaveRoutineAsync(_targetPosition + Vector3.down * _verticalOffset, destroyCancellationToken);
+    }
+
+    private void UpdateProblemVisualCycle()
+    {
+        if (CountUnresolvedProblems() <= 1)
+        {
+            return;
+        }
+
+        _visualCycleTimer += Time.deltaTime;
+        if (_visualCycleTimer >= _problemSpriteCycleInterval)
+        {
+            _visualCycleTimer = 0f;
+            AdvanceToNextUnresolvedVisual();
+        }
+    }
+
+    private void AdvanceToNextUnresolvedVisual()
+    {
+        for (int offset = 1; offset <= _problems.Count; offset++)
+        {
+            int candidateIndex = (_visualProblemIndex + offset) % _problems.Count;
+            if (!_problems[candidateIndex].IsResolved)
+            {
+                _visualProblemIndex = candidateIndex;
+                _visualCycleTimer = 0f;
+                ApplyCurrentProblemSprite();
+                return;
+            }
+        }
+    }
+
+    private void ApplyCurrentProblemSprite()
+    {
+        CatProblemSlot currentSlot = _problems[_visualProblemIndex];
+        _spriteRenderer.sprite = _data.GetProblemSprite(currentSlot.Type);
+    }
+
+    private int CountUnresolvedProblems()
+    {
+        int count = 0;
+        for (int index = 0; index < _problems.Count; index++)
+        {
+            if (!_problems[index].IsResolved)
+            {
+                count++;
+            }
+        }
+
+        return count;
     }
 
     private async Awaitable EnterRoutineAsync(CancellationToken cancellationToken)
