@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7ec4d80cd41bd746a06cc3f499cdf92, type: 3}
+  m_Name: CatData_White
+  m_EditorClassIdentifier: Assembly-CSharp::CatDataSO
+  <Id>k__BackingField: cat_white
+  <DisplayName>k__BackingField: "\u0411\u0435\u043B\u044B\u0439 \u043A\u043E\u0442\u0438\u043A"
+  <BaseRewardCoins>k__BackingField: 35
+  <NeutralSprite>k__BackingField: {fileID: 4581541568085355854, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <HappySprite>k__BackingField: {fileID: 2551542509899599664, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <AngrySprite>k__BackingField: {fileID: -6363659068956809118, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <HungrySprite>k__BackingField: {fileID: -3099620345026499586, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <MessySprite>k__BackingField: {fileID: -5544476801535274550, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}
+  <DirtySprite>k__BackingField: {fileID: -1242866547086899200, guid: d030505e4e4a2054eb590fa8fa1cdead, type: 3}

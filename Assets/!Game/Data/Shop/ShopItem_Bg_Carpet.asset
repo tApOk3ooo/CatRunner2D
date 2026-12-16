@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 674a3a72871f0314d8debc3ad9c675ef, type: 3}
-  m_Name: ShopItem_Bg_Night
+  m_Name: ShopItem_Bg_Carpet
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemDataSO
   <Id>k__BackingField: bg_night
   <DisplayName>k__BackingField: "\u041D\u043E\u0447\u043D\u0430\u044F \u043A\u043E\u043C\u043D\u0430\u0442\u0430"
   <ItemType>k__BackingField: 1
-  <Price>k__BackingField: 50
-  <Icon>k__BackingField: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  <Price>k__BackingField: 100
+  <Icon>k__BackingField: {fileID: 21300000, guid: 3b2a5239c081d684b8a6fa70de74dddf, type: 3}
   <CatData>k__BackingField: {fileID: 0}
-  <BackgroundSprite>k__BackingField: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  <BackgroundSprite>k__BackingField: {fileID: 21300000, guid: 3b2a5239c081d684b8a6fa70de74dddf, type: 3}

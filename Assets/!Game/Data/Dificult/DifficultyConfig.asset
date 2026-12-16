@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: DifficultyConfig
   m_EditorClassIdentifier: Assembly-CSharp::DifficultyConfigSO
   <BaseTimeLimit>k__BackingField: 10
-  <MinTimeLimit>k__BackingField: 4
+  <MinTimeLimit>k__BackingField: 3
   <TimeDecreasePerScore>k__BackingField: 0.25
-  <TwoProblemsScoreThreshold>k__BackingField: 4
+  <TwoProblemsScoreThreshold>k__BackingField: 5
   <ThreeProblemsScoreThreshold>k__BackingField: 10
   <MaxMistakes>k__BackingField: 2

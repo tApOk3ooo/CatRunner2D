@@ -1,0 +1,2041 @@
+fileFormatVersion: 2
+guid: 4cdca456fdfad5a48850bdf82acec658
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6440869117203055162
+    second: Text-Plaque_Sprite_0
+  - first:
+      213: -8078660585367017947
+    second: Text-Plaque_Sprite_1
+  - first:
+      213: -4585570118816426863
+    second: Text-Plaque_Sprite_2
+  - first:
+      213: 6911765085579829479
+    second: Text-Plaque_Sprite_3
+  - first:
+      213: -3618959139098876897
+    second: Text-Plaque_Sprite_4
+  - first:
+      213: 3596425483691333169
+    second: Text-Plaque_Sprite_5
+  - first:
+      213: -501048117688608214
+    second: Text-Plaque_Sprite_6
+  - first:
+      213: 2427075166876225246
+    second: Text-Plaque_Sprite_7
+  - first:
+      213: 4532031938402403398
+    second: Text-Plaque_Sprite_8
+  - first:
+      213: 8267987369651079206
+    second: Text-Plaque_Sprite_9
+  - first:
+      213: 4445923551970618621
+    second: Text-Plaque_Sprite_10
+  - first:
+      213: -4718414510297803309
+    second: Text-Plaque_Sprite_11
+  - first:
+      213: -3224306785697699080
+    second: Text-Plaque_Sprite_12
+  - first:
+      213: -5356805239647527781
+    second: Text-Plaque_Sprite_13
+  - first:
+      213: -8899770750411577334
+    second: Text-Plaque_Sprite_14
+  - first:
+      213: -7913396911080647458
+    second: Text-Plaque_Sprite_15
+  - first:
+      213: -2033958477312813961
+    second: Text-Plaque_Sprite_16
+  - first:
+      213: 7600768119245210126
+    second: Text-Plaque_Sprite_17
+  - first:
+      213: 8268791279683347230
+    second: Text-Plaque_Sprite_18
+  - first:
+      213: 4582013541086633178
+    second: Text-Plaque_Sprite_19
+  - first:
+      213: -2014086918866019506
+    second: Text-Plaque_Sprite_20
+  - first:
+      213: 4401378108744643957
+    second: Text-Plaque_Sprite_21
+  - first:
+      213: 4151718603018473364
+    second: Text-Plaque_Sprite_22
+  - first:
+      213: 6191429695158210701
+    second: Text-Plaque_Sprite_23
+  - first:
+      213: 2085618301550565755
+    second: Text-Plaque_Sprite_24
+  - first:
+      213: -9017334131614327457
+    second: Text-Plaque_Sprite_25
+  - first:
+      213: -5750321468044107007
+    second: Text-Plaque_Sprite_26
+  - first:
+      213: 1262836066928072929
+    second: Text-Plaque_Sprite_27
+  - first:
+      213: -8335276156499217924
+    second: Text-Plaque_Sprite_28
+  - first:
+      213: 6351966857817026878
+    second: Text-Plaque_Sprite_29
+  - first:
+      213: 2145309337402086108
+    second: Text-Plaque_Sprite_30
+  - first:
+      213: 2543971348607977509
+    second: Text-Plaque_Sprite_31
+  - first:
+      213: 6412588193936120242
+    second: Text-Plaque_Sprite_32
+  - first:
+      213: -8824780456890375971
+    second: Text-Plaque_Sprite_33
+  - first:
+      213: -4908454849700409014
+    second: Text-Plaque_Sprite_34
+  - first:
+      213: 9032184436828778188
+    second: Text-Plaque_Sprite_35
+  - first:
+      213: 7827169813918479457
+    second: Text-Plaque_Sprite_36
+  - first:
+      213: 355500610422530867
+    second: Text-Plaque_Sprite_37
+  - first:
+      213: 409301182730460856
+    second: Text-Plaque_Sprite_38
+  - first:
+      213: -3715124166903406310
+    second: Text-Plaque_Sprite_39
+  - first:
+      213: -5582788438647202157
+    second: Text-Plaque_Sprite_40
+  - first:
+      213: 3621285768237339623
+    second: Text-Plaque_Sprite_41
+  - first:
+      213: 5073566737966472028
+    second: Text-Plaque_Sprite_42
+  - first:
+      213: 3460242422001354929
+    second: Text-Plaque_Sprite_43
+  - first:
+      213: 7794903887308687079
+    second: Text-Plaque_Sprite_44
+  - first:
+      213: -7649935637567299950
+    second: Text-Plaque_Sprite_45
+  - first:
+      213: 7232172852881877610
+    second: Text-Plaque_Sprite_46
+  - first:
+      213: 6612531946338268848
+    second: Text-Plaque_Sprite_47
+  - first:
+      213: 6095055051731650880
+    second: Text-Plaque_Sprite_48
+  - first:
+      213: 977499130990830824
+    second: Text-Plaque_Sprite_49
+  - first:
+      213: 2275915666714417671
+    second: Text-Plaque_Sprite_50
+  - first:
+      213: 5800408030582411790
+    second: Text-Plaque_Sprite_51
+  - first:
+      213: -8788484419509480411
+    second: Text-Plaque_Sprite_52
+  - first:
+      213: -6536083048817632078
+    second: Text-Plaque_Sprite_53
+  - first:
+      213: -5803217746895067052
+    second: Text-Plaque_Sprite_54
+  - first:
+      213: 5833687339405152320
+    second: Text-Plaque_Sprite_55
+  - first:
+      213: 1951148241605080822
+    second: Text-Plaque_Sprite_56
+  - first:
+      213: 3470809517616261668
+    second: Text-Plaque_Sprite_57
+  - first:
+      213: 6504009186369194780
+    second: Text-Plaque_Sprite_58
+  - first:
+      213: -1993506015947326877
+    second: Text-Plaque_Sprite_59
+  - first:
+      213: -899083542780470548
+    second: Text-Plaque_Sprite_60
+  - first:
+      213: -8858629451987602620
+    second: Text-Plaque_Sprite_61
+  - first:
+      213: 4732314442096357103
+    second: Text-Plaque_Sprite_62
+  - first:
+      213: -6054730482932229294
+    second: Text-Plaque_Sprite_63
+  - first:
+      213: 1531647973454041167
+    second: Text-Plaque_Sprite_64
+  - first:
+      213: 6666615972793194242
+    second: Text-Plaque_Sprite_65
+  - first:
+      213: 419390537954161781
+    second: Text-Plaque_Sprite_66
+  - first:
+      213: -7107889174802162891
+    second: Text-Plaque_Sprite_67
+  - first:
+      213: 6030647307523368529
+    second: Text-Plaque_Sprite_68
+  - first:
+      213: -6519161736489481357
+    second: Text-Plaque_Sprite_69
+  - first:
+      213: 424084473921089386
+    second: Text-Plaque_Sprite_70
+  - first:
+      213: 6340423452018856181
+    second: Text-Plaque_Sprite_71
+  - first:
+      213: -2686806832068349120
+    second: Text-Plaque_Sprite_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2047
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a320caf3650926950800000000000000
+      internalID: 6440869117203055162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_1
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 2032
+        width: 180
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526ef3c0005d2ef80800000000000000
+      internalID: -8078660585367017947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_2
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 2043
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1941d47b548cc50c0800000000000000
+      internalID: -4585570118816426863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_3
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 2041
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0eee8a9b58bef50800000000000000
+      internalID: 6911765085579829479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 2040
+        width: 407
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14ab5946dfd6cdc0800000000000000
+      internalID: -3618959139098876897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_5
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 2016
+        width: 82
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13695983ce119e130800000000000000
+      internalID: 3596425483691333169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_6
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 2030
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2adac1446beb09f0800000000000000
+      internalID: -501048117688608214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_7
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1768
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede44dc4104bea120800000000000000
+      internalID: 2427075166876225246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 224
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6444337490305ee30800000000000000
+      internalID: 4532031938402403398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628087ff4bacdb270800000000000000
+      internalID: 8267987369651079206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_10
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 161
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc60cd3ae713bd30800000000000000
+      internalID: 4445923551970618621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_11
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 152
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d596aa8003d48eb0800000000000000
+      internalID: -4718414510297803309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_12
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 138
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa6b9fbf06f043d0800000000000000
+      internalID: -3224306785697699080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_13
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 139
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c9bdf140ec8a5b0800000000000000
+      internalID: -5356805239647527781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_14
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 144
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a086e4fc7a9ad7480800000000000000
+      internalID: -8899770750411577334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_15
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 136
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed45d54bf67fd2290800000000000000
+      internalID: -7913396911080647458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_16
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 143
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77410ef8a8de5c3e0800000000000000
+      internalID: -2033958477312813961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_17
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 114
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0289b7755a5b7960800000000000000
+      internalID: 7600768119245210126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_18
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 117
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13af53ebd5a0c270800000000000000
+      internalID: 8268791279683347230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_19
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 126
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc9f700a05969f30800000000000000
+      internalID: 4582013541086633178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 110
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bda3e4e968c04e0800000000000000
+      internalID: -2014086918866019506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 111
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575b7e50216d41d30800000000000000
+      internalID: 4401378108744643957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_22
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 128
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f0c4c921edd9930800000000000000
+      internalID: 4151718603018473364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_23
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 98
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80d5bf01806ce550800000000000000
+      internalID: 6191429695158210701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_24
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 94
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7999f09bca91fc10800000000000000
+      internalID: 2085618301550565755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_25
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 101
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d5f18126efbd280800000000000000
+      internalID: -9017334131614327457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_26
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 95
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103ade06711c230b0800000000000000
+      internalID: -5750321468044107007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_27
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 106
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e89cca46be768110800000000000000
+      internalID: 1262836066928072929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_28
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1b4137f76235c80800000000000000
+      internalID: -8335276156499217924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_29
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 87
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31fc39f338b62850800000000000000
+      internalID: 6351966857817026878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_30
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 92
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd21e2dd97ba5cd10800000000000000
+      internalID: 2145309337402086108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_31
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 97
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528cc8886700e4320800000000000000
+      internalID: 2543971348607977509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_32
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 82
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b91d6eacf61ef850800000000000000
+      internalID: 6412588193936120242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_33
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 92
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd06d3e1ee4188580800000000000000
+      internalID: -8824780456890375971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_34
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 96
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41509ff15aa1ebb0800000000000000
+      internalID: -4908454849700409014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_35
+      rect:
+        serializedVersion: 2
+        x: 1527
+        y: 90
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cceadf604e3c85d70800000000000000
+      internalID: 9032184436828778188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_36
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 82
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1647543c971bf9c60800000000000000
+      internalID: 7827169813918479457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_37
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 77
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3336ba1fbedfee400800000000000000
+      internalID: 355500610422530867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_38
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 82
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bedbc2d1412ea500800000000000000
+      internalID: 409301182730460856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_39
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 79
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11e047f04a317cc0800000000000000
+      internalID: -3715124166903406310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_40
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e96427e73f582b0800000000000000
+      internalID: -5582788438647202157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_41
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 76
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3d6f54834614230800000000000000
+      internalID: 3621285768237339623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_42
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 68
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b9ab8311ee86640800000000000000
+      internalID: 5073566737966472028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_43
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 56
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8c0205620450030800000000000000
+      internalID: 3460242422001354929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_44
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 71
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6885d49cf0d2c60800000000000000
+      internalID: 7794903887308687079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_45
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 63
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e13389118f5d590800000000000000
+      internalID: -7649935637567299950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_46
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 62
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a6f3a54e6dd5460800000000000000
+      internalID: 7232172852881877610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_47
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 72
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b63a6f35ce64cb50800000000000000
+      internalID: 6612531946338268848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_48
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 47
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0494aecc64cf59450800000000000000
+      internalID: 6095055051731650880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_49
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 53
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e426f6d746c09d00800000000000000
+      internalID: 977499130990830824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_50
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 48
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a52459d3da59f10800000000000000
+      internalID: 2275915666714417671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_51
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 48
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0210373f503f7050800000000000000
+      internalID: 5800408030582411790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_52
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524151ddbf7090680800000000000000
+      internalID: -8788484419509480411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_53
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 38
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bcd5c4c81b2b45a0800000000000000
+      internalID: -6536083048817632078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_54
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 50
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458a31ab434d67fa0800000000000000
+      internalID: -5803217746895067052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_55
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 55
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04010fb1abb65f050800000000000000
+      internalID: 5833687339405152320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_56
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 44
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6bff4fcfed31b10800000000000000
+      internalID: 1951148241605080822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_57
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 40
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42aef8cfddaca2030800000000000000
+      internalID: 3470809517616261668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_58
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 22
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bc96135e1e24a50800000000000000
+      internalID: 6504009186369194780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_59
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 24
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36afadd27d4a554e0800000000000000
+      internalID: -1993506015947326877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_60
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 30
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea9b290840d583f0800000000000000
+      internalID: -899083542780470548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_61
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 33
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443377dc273df0580800000000000000
+      internalID: -8858629451987602620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_62
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 28
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feeaa9689ee8ca140800000000000000
+      internalID: 4732314442096357103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_63
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 21
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b581284b649fba0800000000000000
+      internalID: -6054730482932229294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_64
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 25
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40dca287b1814510800000000000000
+      internalID: 1531647973454041167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_65
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 30
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2079840f7e3948c50800000000000000
+      internalID: 6666615972793194242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_66
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574fae4e879f1d500800000000000000
+      internalID: 419390537954161781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_67
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 3
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b92196474bb5d90800000000000000
+      internalID: -7107889174802162891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_68
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 0
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156a89246c921b350800000000000000
+      internalID: 6030647307523368529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_69
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bc93fc0f84785a0800000000000000
+      internalID: -6519161736489481357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_70
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 3
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f23d60596a2e500800000000000000
+      internalID: 424084473921089386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_71
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 3
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0d32f5985bdf750800000000000000
+      internalID: 6340423452018856181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Text-Plaque_Sprite_72
+      rect:
+        serializedVersion: 2
+        x: 1979
+        y: 4
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043397aeb6b86bad0800000000000000
+      internalID: -2686806832068349120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Text-Plaque_Sprite_0: 6440869117203055162
+      Text-Plaque_Sprite_1: -8078660585367017947
+      Text-Plaque_Sprite_10: 4445923551970618621
+      Text-Plaque_Sprite_11: -4718414510297803309
+      Text-Plaque_Sprite_12: -3224306785697699080
+      Text-Plaque_Sprite_13: -5356805239647527781
+      Text-Plaque_Sprite_14: -8899770750411577334
+      Text-Plaque_Sprite_15: -7913396911080647458
+      Text-Plaque_Sprite_16: -2033958477312813961
+      Text-Plaque_Sprite_17: 7600768119245210126
+      Text-Plaque_Sprite_18: 8268791279683347230
+      Text-Plaque_Sprite_19: 4582013541086633178
+      Text-Plaque_Sprite_2: -4585570118816426863
+      Text-Plaque_Sprite_20: -2014086918866019506
+      Text-Plaque_Sprite_21: 4401378108744643957
+      Text-Plaque_Sprite_22: 4151718603018473364
+      Text-Plaque_Sprite_23: 6191429695158210701
+      Text-Plaque_Sprite_24: 2085618301550565755
+      Text-Plaque_Sprite_25: -9017334131614327457
+      Text-Plaque_Sprite_26: -5750321468044107007
+      Text-Plaque_Sprite_27: 1262836066928072929
+      Text-Plaque_Sprite_28: -8335276156499217924
+      Text-Plaque_Sprite_29: 6351966857817026878
+      Text-Plaque_Sprite_3: 6911765085579829479
+      Text-Plaque_Sprite_30: 2145309337402086108
+      Text-Plaque_Sprite_31: 2543971348607977509
+      Text-Plaque_Sprite_32: 6412588193936120242
+      Text-Plaque_Sprite_33: -8824780456890375971
+      Text-Plaque_Sprite_34: -4908454849700409014
+      Text-Plaque_Sprite_35: 9032184436828778188
+      Text-Plaque_Sprite_36: 7827169813918479457
+      Text-Plaque_Sprite_37: 355500610422530867
+      Text-Plaque_Sprite_38: 409301182730460856
+      Text-Plaque_Sprite_39: -3715124166903406310
+      Text-Plaque_Sprite_4: -3618959139098876897
+      Text-Plaque_Sprite_40: -5582788438647202157
+      Text-Plaque_Sprite_41: 3621285768237339623
+      Text-Plaque_Sprite_42: 5073566737966472028
+      Text-Plaque_Sprite_43: 3460242422001354929
+      Text-Plaque_Sprite_44: 7794903887308687079
+      Text-Plaque_Sprite_45: -7649935637567299950
+      Text-Plaque_Sprite_46: 7232172852881877610
+      Text-Plaque_Sprite_47: 6612531946338268848
+      Text-Plaque_Sprite_48: 6095055051731650880
+      Text-Plaque_Sprite_49: 977499130990830824
+      Text-Plaque_Sprite_5: 3596425483691333169
+      Text-Plaque_Sprite_50: 2275915666714417671
+      Text-Plaque_Sprite_51: 5800408030582411790
+      Text-Plaque_Sprite_52: -8788484419509480411
+      Text-Plaque_Sprite_53: -6536083048817632078
+      Text-Plaque_Sprite_54: -5803217746895067052
+      Text-Plaque_Sprite_55: 5833687339405152320
+      Text-Plaque_Sprite_56: 1951148241605080822
+      Text-Plaque_Sprite_57: 3470809517616261668
+      Text-Plaque_Sprite_58: 6504009186369194780
+      Text-Plaque_Sprite_59: -1993506015947326877
+      Text-Plaque_Sprite_6: -501048117688608214
+      Text-Plaque_Sprite_60: -899083542780470548
+      Text-Plaque_Sprite_61: -8858629451987602620
+      Text-Plaque_Sprite_62: 4732314442096357103
+      Text-Plaque_Sprite_63: -6054730482932229294
+      Text-Plaque_Sprite_64: 1531647973454041167
+      Text-Plaque_Sprite_65: 6666615972793194242
+      Text-Plaque_Sprite_66: 419390537954161781
+      Text-Plaque_Sprite_67: -7107889174802162891
+      Text-Plaque_Sprite_68: 6030647307523368529
+      Text-Plaque_Sprite_69: -6519161736489481357
+      Text-Plaque_Sprite_7: 2427075166876225246
+      Text-Plaque_Sprite_70: 424084473921089386
+      Text-Plaque_Sprite_71: 6340423452018856181
+      Text-Plaque_Sprite_72: -2686806832068349120
+      Text-Plaque_Sprite_8: 4532031938402403398
+      Text-Plaque_Sprite_9: 8267987369651079206
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
