@@ -12,13 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa556aa0ebc053d46bb0b602f8a8b8aa, type: 3}
   m_Name: AudioConfig
   m_EditorClassIdentifier: Assembly-CSharp::AudioConfigSO
-  <MainMenuMusic>k__BackingField: {fileID: 0}
-  <GameplayMusic>k__BackingField: {fileID: 0}
-  <MenuCatTapClip>k__BackingField: {fileID: 0}
-  <RubFeedClip>k__BackingField: {fileID: 0}
-  <RubBrushClip>k__BackingField: {fileID: 0}
-  <RubWashClip>k__BackingField: {fileID: 0}
-  <CatPurrClip>k__BackingField: {fileID: 0}
-  <WrongToolClip>k__BackingField: {fileID: 0}
-  <TimerTickClip>k__BackingField: {fileID: 0}
-  <TimerExpiredClip>k__BackingField: {fileID: 0}
+  <MainMenuMusic>k__BackingField: {fileID: 8300000, guid: aab07f14df9acbb45881c5f512e89624, type: 3}
+  <GameplayMusic>k__BackingField: {fileID: 8300000, guid: dd8dac63083d56842ab254ac9d1c4b7b, type: 3}
+  <ShopMusic>k__BackingField: {fileID: 8300000, guid: 86872e0ca3147ee46a32610ee1f701f9, type: 3}
+  <MenuCatTapClip>k__BackingField: {fileID: 8300000, guid: 9778c95f3370ef948912e43bc881b8aa, type: 3}
+  <ToolGrabClip>k__BackingField: {fileID: 8300000, guid: 242db3dc400424141b7032db46febdc6, type: 3}
+  <ToolReleaseClip>k__BackingField: {fileID: 8300000, guid: 0d706a4ec551e4e4c8efcaf3dcb16563, type: 3}
+  <RubFeedClip>k__BackingField: {fileID: 8300000, guid: 8ae26e1ba99603c44aeee0fb19301bac, type: 3}
+  <RubBrushClip>k__BackingField: {fileID: 8300000, guid: 4d0893695f70cbb47a60adf05970dc22, type: 3}
+  <RubWashClip>k__BackingField: {fileID: 8300000, guid: 699fadff05bef944fa106551ff6f1898, type: 3}
+  <CatPurrClip>k__BackingField: {fileID: 8300000, guid: bbfa23c9961ad9843be9bf73c20c7089, type: 3}
+  <WrongToolClip>k__BackingField: {fileID: 8300000, guid: 3fbd9d4ddfb328a43879e117f8b7d58f, type: 3}
+  <TimerTickClip>k__BackingField: {fileID: 8300000, guid: bbd3e0f06c5c48c459a32cbba3b1587d, type: 3}
+  <TimerExpiredClip>k__BackingField: {fileID: 8300000, guid: 0743d4838d6a557428f15a51f5b13cb0, type: 3}
+  <GameOverClip>k__BackingField: {fileID: 8300000, guid: 390b4cc5eca01a74dbfed653787963dd, type: 3}
+  <UiClickClip>k__BackingField: {fileID: 8300000, guid: bdfc99e73e433b54a96801a40f81214a, type: 3}
+  <PurchaseClip>k__BackingField: {fileID: 8300000, guid: 7ed39719a9c730d4fbdbb3ae3927310e, type: 3}

@@ -167,6 +167,7 @@ GameObject:
   - component: {fileID: 140557836}
   - component: {fileID: 140557835}
   - component: {fileID: 140557834}
+  - component: {fileID: 140557837}
   m_Layer: 0
   m_Name: ShopButton
   m_TagString: Untagged
@@ -287,6 +288,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 140557832}
   m_CullTransparentMesh: 1
+--- !u!114 &140557837
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 140557832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f879c85b69293844c9f50ac9db91b02d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UiButtonClickSfx
+  _audioConfig: {fileID: 11400000, guid: f9cc568b0cd10b64887fdb876d44cfdd, type: 2}
 --- !u!1 &165119289
 GameObject:
   m_ObjectHideFlags: 0
@@ -1502,6 +1516,7 @@ GameObject:
   - component: {fileID: 802494708}
   - component: {fileID: 802494707}
   - component: {fileID: 802494706}
+  - component: {fileID: 802494709}
   m_Layer: 0
   m_Name: RestartButton
   m_TagString: Untagged
@@ -1610,6 +1625,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 802494704}
   m_CullTransparentMesh: 1
+--- !u!114 &802494709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 802494704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f879c85b69293844c9f50ac9db91b02d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UiButtonClickSfx
+  _audioConfig: {fileID: 11400000, guid: f9cc568b0cd10b64887fdb876d44cfdd, type: 2}
 --- !u!1 &810339920
 GameObject:
   m_ObjectHideFlags: 0
@@ -1906,7 +1934,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1041528872
@@ -2684,6 +2712,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameplayAudioBridge
   _audioConfig: {fileID: 11400000, guid: f9cc568b0cd10b64887fdb876d44cfdd, type: 2}
+  _gameplayController: {fileID: 1819500237}
+  _toolTrayController: {fileID: 1335236947}
   _rubSfxCooldown: 0.18
   _wrongToolCooldown: 0.25
   _timerTickThreshold: 3.5
@@ -2714,6 +2744,7 @@ GameObject:
   - component: {fileID: 1570886169}
   - component: {fileID: 1570886168}
   - component: {fileID: 1570886167}
+  - component: {fileID: 1570886170}
   m_Layer: 0
   m_Name: MenuButton
   m_TagString: Untagged
@@ -2822,6 +2853,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1570886165}
   m_CullTransparentMesh: 1
+--- !u!114 &1570886170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570886165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f879c85b69293844c9f50ac9db91b02d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UiButtonClickSfx
+  _audioConfig: {fileID: 11400000, guid: f9cc568b0cd10b64887fdb876d44cfdd, type: 2}
 --- !u!1 &1572188658
 GameObject:
   m_ObjectHideFlags: 0
@@ -3230,7 +3274,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1228162111533437878, guid: efbad466a8873dd4ba254a449eaf55f4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1835074653}
   m_SourcePrefab: {fileID: 100100000, guid: efbad466a8873dd4ba254a449eaf55f4, type: 3}
 --- !u!224 &1835074650 stripped
 RectTransform:
@@ -3248,6 +3295,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1803279bb91c2942a7bc0cf21b0b77c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopPanelView
+--- !u!1 &1835074652 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1228162111533437878, guid: efbad466a8873dd4ba254a449eaf55f4, type: 3}
+  m_PrefabInstance: {fileID: 1835074649}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1835074653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1835074652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f879c85b69293844c9f50ac9db91b02d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UiButtonClickSfx
+  _audioConfig: {fileID: 11400000, guid: f9cc568b0cd10b64887fdb876d44cfdd, type: 2}
 --- !u!1 &1836465892
 GameObject:
   m_ObjectHideFlags: 0
@@ -3374,7 +3439,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1836465895

@@ -18,6 +18,10 @@ public sealed class ShopPanelView : MonoBehaviour
     private readonly List<ShopItemCardView> _spawnedCards = new();
 
     public event Action BackgroundSelectionChanged;
+    public event Action Opened;
+    public event Action Closed;
+    public event Action ItemPurchased;
+    public event Action ItemSelected;
 
     private void OnEnable()
     {
@@ -38,11 +42,13 @@ public sealed class ShopPanelView : MonoBehaviour
     public void Open()
     {
         gameObject.SetActive(true);
+        Opened?.Invoke();
     }
 
     public void Close()
     {
         gameObject.SetActive(false);
+        Closed?.Invoke();
     }
 
     private void HandleCoinsChanged(int coins)
@@ -117,6 +123,15 @@ public sealed class ShopPanelView : MonoBehaviour
         {
             progress.UnlockAndSelectBackground(item.Id);
             BackgroundSelectionChanged?.Invoke();
+        }
+
+        if (!isUnlocked)
+        {
+            ItemPurchased?.Invoke();
+        }
+        else
+        {
+            ItemSelected?.Invoke();
         }
 
         Refresh();

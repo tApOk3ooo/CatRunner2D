@@ -4,6 +4,8 @@ public sealed class GameplayAudioBridge : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private AudioConfigSO _audioConfig;
+    [SerializeField] private GameplayController _gameplayController;
+    [SerializeField] private ToolTrayController _toolTrayController;
 
     [Header("Cooldowns")]
     [SerializeField] private float _rubSfxCooldown = 0.18f;
@@ -14,6 +16,13 @@ public sealed class GameplayAudioBridge : MonoBehaviour
     private float _nextRubSfxTime;
     private float _nextWrongToolSfxTime;
     private int _lastTickSecond = -1;
+
+    private void OnEnable()
+    {
+        _gameplayController.GameOver += HandleGameOver;
+        _toolTrayController.ToolGrabbed += HandleToolGrabbed;
+        _toolTrayController.ToolReleased += HandleToolReleased;
+    }
 
     private void Start()
     {
@@ -116,8 +125,26 @@ public sealed class GameplayAudioBridge : MonoBehaviour
         GameRoot.Instance.AudioService.PlaySfx(_audioConfig.TimerExpiredClip);
     }
 
+    private void HandleToolGrabbed(StickyToolItem tool)
+    {
+        GameRoot.Instance.AudioService.PlaySfx(_audioConfig.ToolGrabClip);
+    }
+
+    private void HandleToolReleased(StickyToolItem tool)
+    {
+        GameRoot.Instance.AudioService.PlaySfx(_audioConfig.ToolReleaseClip);
+    }
+
+    private void HandleGameOver(int finalScore, int highScore)
+    {
+        GameRoot.Instance.AudioService.PlaySfx(_audioConfig.GameOverClip);
+    }
+
     private void OnDisable()
     {
+        _gameplayController.GameOver -= HandleGameOver;
+        _toolTrayController.ToolGrabbed -= HandleToolGrabbed;
+        _toolTrayController.ToolReleased -= HandleToolReleased;
         UnbindCat();
     }
 }
